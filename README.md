@@ -1,6 +1,6 @@
 # RDC Auto Stand — When Should I Leave?
 
-A small Python command-line tool that helps **Piyush Sharma** (friend and regular commuter) decide when to leave home and reach the **RDC auto stand in Raj Nagar, Ghaziabad** for rides to **Bus Adda** or **Shaheed Sthal Metro**, based on departure waits recorded on **2026-12-30 (12:30–12:52)**.
+A small Python command-line tool that helps **Piyush Sharma** (friend and regular commuter) decide when to leave home and reach the **RDC auto-rickshaw stand in Raj Nagar, Ghaziabad** for shared auto-rickshaw rides to **Bus Adda** or **Shaheed Sthal Metro**, based on departure waits recorded on **2026-12-30 (12:30–12:52)**.
 
 - **Place:** RDC auto stand, Raj Nagar, Ghaziabad
 - **Person:** Piyush Sharma (friend, regular commuter)

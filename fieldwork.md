@@ -1,7 +1,7 @@
 # Fieldwork
 
 ## Place & Time
-- **Location:** E-rickshaw stand near RDC, Raj Nagar, Ghaziabad (routes toward Bus Adda and Shaheed Sthal Metro Station)
+- **Location:** Auto-rickshaw stand near RDC, Raj Nagar, Ghaziabad (routes toward Bus Adda and Shaheed Sthal Metro Station)
 - **Date:** 2026-12-30 (12:30–12:52)
 - **Where I stood:** RDC auto stand
 - **How long I stayed:** 22 minutes
@@ -14,13 +14,13 @@
 
 ## Conversation with Piyush Sharma
 - **Name:** Piyush Sharma
-- **Role:** Friend and regular e-rickshaw commuter
+- **Role:** Friend and regular shared auto-rickshaw commuter
 - **How collected:** Direct conversation
 - **3 things he said:**
-  1. When asked when waiting made him late: *"Once, when I had an important examination, waiting for an e-rickshaw made me late."*
+  1. When asked when waiting made him late: *"Once, when I had an important examination, waiting for an auto-rickshaw made me late."*
   2. When asked how frequently he faces this problem: *"I face this problem frequently."*
-  3. When asked what would reduce waiting time: *"Having more readily available e-rickshaws and not waiting too long to fill every seat could reduce waiting time."*
-- **1 thing that surprised me:** Waiting for an e-rickshaw can make someone late for an important examination. *(Consider adding a more specific unexpected detail from your conversation if you have one.)*
+  3. When asked what would reduce waiting time: *"Having more readily available auto-rickshaws and not waiting too long to fill every seat could reduce waiting time."*
+- **1 thing that surprised me:** Waiting for an auto-rickshaw can make someone late for an important examination. *(Consider adding a more specific unexpected detail from your conversation if you have one.)*
 
 ## Conversation with Driver
 - **Name:** Not provided
