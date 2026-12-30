@@ -5,7 +5,7 @@ A small Python command-line tool that helps **Piyush Sharma** (friend and regula
 - **Place:** RDC auto stand, Raj Nagar, Ghaziabad
 - **Person:** Piyush Sharma (friend, regular commuter)
 - **Date collected:** 2026-12-30 (12:30–12:52, 22 minutes)
-- **Demo video (3 min):** *[TODO — add link to your 3-minute screen recording here]*
+- **Demo video (3 min):** [Watch screen recording on Google Drive](https://drive.google.com/file/d/1aakyBU_wPczUpG-f1tcUvaY8x7HlRwQ-/view?usp=sharing)
 
 ---
 
