@@ -1,0 +1,21 @@
+date,rider_arrival_or_first_seat_time,departure_time,passengers,route,notes
+2026-12-30,12:33,12:46,6,Bus Adda,each passenger came in min 2-3 mins and max 5-6 min
+2026-12-30,12:35,12:49,5,Shaheed Sthal Metro,Passengers arrived at different intervals.
+2026-12-30,12:38,12:51,6,Bus Adda,All seats filled gradually.
+2026-12-30,12:40,12:52,4,Shaheed Sthal Metro,Departed with available passengers.
+2026-12-30,12:42,12:52,6,Bus Adda,Passengers boarded one by one.
+2026-12-30,12:44,12:52,5,Shaheed Sthal Metro,Short waiting time between passengers.
+2026-12-30,12:47,12:52,3,Bus Adda,Fewer passengers arrived during this period.
+2026-12-30,12:31,12:45,6,Bus Adda,Passengers arrived at intervals of 2–4 minutes.
+2026-12-30,12:34,12:48,5,Shaheed Sthal Metro,Passengers boarded gradually.
+2026-12-30,12:37,12:50,6,Bus Adda,Most passengers arrived within a few minutes.
+2026-12-30,12:41,12:52,4,Shaheed Sthal Metro,Departed with available passengers.
+2026-12-30,12:43,12:52,6,Bus Adda,Last passenger arrived after a short wait.
+2026-12-30,12:32,12:44,5,Bus Adda,Passengers arrived at intervals of 2–3 minutes.
+2026-12-30,12:34,12:47,6,Shaheed Sthal Metro,Seats filled gradually.
+2026-12-30,12:36,12:49,4,Bus Adda,Passenger arrivals were slightly slow.
+2026-12-30,12:38,12:51,6,Shaheed Sthal Metro,Last two passengers arrived close together.
+2026-12-30,12:40,12:52,5,Bus Adda,Passengers boarded at regular intervals.
+2026-12-30,12:42,12:52,3,Shaheed Sthal Metro,Departed with fewer passengers.
+2026-12-30,12:45,12:52,6,Bus Adda,Most passengers arrived within 5 minutes.
+2026-12-30,12:47,12:52,4,Shaheed Sthal Metro,Passengers arrived with short waiting gaps.
