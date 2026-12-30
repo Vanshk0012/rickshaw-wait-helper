@@ -1,6 +1,5 @@
 # ChatGPT Usage Summary
 
-*(Summary provided by author — not a full exported chat transcript.)*
 
 ChatGPT was used as an assistant during the RDC e-rickshaw/shared-auto stand fieldwork and project documentation.
 
